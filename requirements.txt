@@ -1,0 +1,17 @@
+# Requirements for Scanner
+# -----------------------
+# This project uses ONLY the Python standard library.
+# No third-party packages are required.
+#
+# This file exists as industry best practice so that:
+#   1. CI/CD pipelines can run `pip install -r requirements.txt` uniformly
+#   2. Contributors immediately know the dependency footprint is zero
+#   3. Future dependencies have a clear place to be declared
+#
+# Usage:
+#   pip install -r requirements.txt
+#
+# For development/editable install (recommended):
+#   pip install -e .
+
+# --- No external dependencies ---

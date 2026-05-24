@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanner"
+version = "1.0.0"
+description = "Lightweight static code analysis CLI for security and code-quality findings"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["security", "static-analysis", "scanner", "cli"]
+
+[project.scripts]
+scanner = "scanner.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["scanner*"]
+exclude = ["sample-project*", "src*", "dist*"]
